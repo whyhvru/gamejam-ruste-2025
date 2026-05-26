@@ -1,6 +1,6 @@
 # RUST-E
 
-Short experimental top-down narrative game about a newly created robot.
+Short experimental top-down game about a robot created by a lonely scientist.
 
 ## About
 
